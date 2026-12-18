@@ -6909,7 +6909,7 @@ p {
         space-between;
 
     padding:
-        clamp(1.45rem, 3vw, 2.2rem);
+        clamp(1.45rem, 3vw, 2.2rem) 0px;
 
     border:
         1px solid var(--border-soft);
@@ -7050,6 +7050,8 @@ p {
 
     font-weight:
         800;
+    padding-left: 
+        clamp(1.45rem, 3vw, 2.2rem);
 
 }
 
