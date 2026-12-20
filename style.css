@@ -25906,3 +25906,25 @@ L14596: closes the current CSS declaration block.
         display: none !important;
     }
 }
+
+/* ADDED 2026-12-18 -- Volunteer photos and boxes */
+.volunteer-container {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  width: 100%;
+}
+.volunteer-card {
+  flex: 0 0 calc(33.333% - 1em);
+  box-sizing: border-box;
+}
+.volunteer-card img {
+  border-radius: 1.25rem;
+  width: 100%;
+  display: block;
+}
+.volunteer-card strong {
+  color: var(--navy-950);
+  font-family: var(--font-heading);
+  font-size: 0.92rem;
+}

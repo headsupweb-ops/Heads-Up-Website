@@ -2350,6 +2350,20 @@ const teamLibrary = {
                     <li>Share practical experience and new perspectives</li>
                     <li>Follow program privacy, safety, and communication expectations</li>
                 </ul>
+                <!------------ BEGIN MENTOR CARDS ------------>
+                <h3>Current Mentors</h3>
+                <div class = "volunteer-container">
+
+                  <div class = "volunteer-card">
+                    <img src = "images/volunteers/aarushi.jpeg" />
+                    <p>
+                      <strong>Aarushi</strong>
+                      <br/>
+                      Mentor
+                    </p>
+                  </div>
+                </div>
+                <!------------ END MENTOR CARDS ------------>
             `,
 
         actions: [
@@ -2400,6 +2414,58 @@ const teamLibrary = {
                     <li>Celebrate progress without taking over the student's work</li>
                     <li>Communicate reliably with program leadership</li>
                 </ul>
+
+                <!------------ BEGIN VOLUNTEER CARDS ------------>
+                <h3>Current Tutors and Volunteers</h3>
+                <div class = "volunteer-container">
+
+                  <div class = "volunteer-card">
+                    <img src = "images/volunteers/audrey.jpg" />
+                    <p>
+                      <strong>Audrey</strong>
+                      <br/>
+                      Volunteer
+                    </p>
+                  </div>
+
+                  <div class = "volunteer-card">
+                    <img src = "images/volunteers/david.jpg" />
+                    <p>
+                      <strong>David</strong>
+                      <br/>
+                      Volunteer
+                    </p>
+                  </div>
+
+                  <div class = "volunteer-card">
+                    <img src = "images/volunteers/joana.jpg" />
+                    <p>
+                      <strong>Joana</strong>
+                      <br/>
+                      Volunteer
+                    </p>
+                  </div>
+
+                  <div class = "volunteer-card">
+                    <img src = "images/volunteers/layna.jpg" />
+                    <p>
+                      <strong>Layna</strong>
+                      <br/>
+                      Volunteer
+                    </p>
+                  </div>
+
+                  <div class = "volunteer-card">
+                    <img src = "images/volunteers/shivani.jpeg" />
+                    <p>
+                      <strong>Shivani</strong>
+                      <br/>
+                      Tutor
+                    </p>
+                  </div>
+
+                </div>
+                <!------------ END VOLUNTEER CARDS ------------>
             `,
 
         actions: [
