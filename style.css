@@ -180,22 +180,22 @@
     /* Shadows */
 
     --shadow-xs:
-        0 4px 12px rgba(4, 27, 61, 0.05);
+        0 2px 6px rgba(4, 27, 61, 0.06);
 
     --shadow-sm:
-        0 8px 22px rgba(4, 27, 61, 0.07);
+        0 3px 10px rgba(4, 27, 61, 0.08);
 
     --shadow-md:
-        0 18px 48px rgba(4, 27, 61, 0.10);
+        0 6px 16px rgba(4, 27, 61, 0.10);
 
     --shadow-lg:
-        0 28px 80px rgba(4, 27, 61, 0.15);
+        0 10px 24px rgba(4, 27, 61, 0.14);
 
     --shadow-gold:
-        0 16px 40px rgba(255, 183, 3, 0.20);
+        0 6px 16px rgba(255, 183, 3, 0.22);
 
     --shadow-blue:
-        0 18px 55px rgba(15, 63, 140, 0.20);
+        0 8px 20px rgba(15, 63, 140, 0.20);
 
 
     /* Typography */
@@ -652,265 +652,6 @@ p {
 /* =============================================================
    03. AMBIENT BACKGROUND AND SLOW NEON MOTION
 ============================================================= */
-
-.ambient-background {
-
-    position:
-        fixed;
-
-    inset:
-        0;
-
-    z-index:
-        -10;
-
-    overflow:
-        hidden;
-
-    pointer-events:
-        none;
-
-}
-
-
-.ambient-orb {
-
-    position:
-        absolute;
-
-    display:
-        block;
-
-    border-radius:
-        50%;
-
-    filter:
-        blur(90px);
-
-    opacity:
-        0.25;
-
-    will-change:
-        transform;
-
-}
-
-
-.ambient-orb--gold {
-
-    top:
-        -12rem;
-
-    left:
-        -10rem;
-
-    width:
-        38rem;
-
-    height:
-        38rem;
-
-    background:
-        radial-gradient(
-            circle,
-            rgba(255, 183, 3, 0.92),
-            rgba(255, 183, 3, 0)
-        );
-
-    animation:
-        ambientDriftGold
-        38s
-        ease-in-out
-        infinite
-        alternate;
-
-}
-
-
-.ambient-orb--blue {
-
-    top:
-        22%;
-
-    right:
-        -16rem;
-
-    width:
-        48rem;
-
-    height:
-        48rem;
-
-    background:
-        radial-gradient(
-            circle,
-            rgba(43, 109, 193, 0.82),
-            rgba(43, 109, 193, 0)
-        );
-
-    animation:
-        ambientDriftBlue
-        46s
-        ease-in-out
-        infinite
-        alternate;
-
-}
-
-
-.ambient-orb--teal {
-
-    bottom:
-        -14rem;
-
-    left:
-        22%;
-
-    width:
-        42rem;
-
-    height:
-        42rem;
-
-    background:
-        radial-gradient(
-            circle,
-            rgba(13, 148, 136, 0.58),
-            rgba(13, 148, 136, 0)
-        );
-
-    animation:
-        ambientDriftTeal
-        42s
-        ease-in-out
-        infinite
-        alternate;
-
-}
-
-
-.ambient-grid {
-
-    position:
-        absolute;
-
-    inset:
-        0;
-
-    opacity:
-        0.2;
-
-    background-image:
-        linear-gradient(
-            rgba(8, 43, 99, 0.045) 1px,
-            transparent 1px
-        ),
-        linear-gradient(
-            90deg,
-            rgba(8, 43, 99, 0.045) 1px,
-            transparent 1px
-        );
-
-    background-size:
-        72px 72px;
-
-    mask-image:
-        linear-gradient(
-            to bottom,
-            transparent,
-            black 12%,
-            black 82%,
-            transparent
-        );
-
-}
-
-
-@keyframes ambientDriftGold {
-
-    0% {
-
-        transform:
-            translate3d(0, 0, 0)
-            scale(0.96);
-
-    }
-
-    50% {
-
-        transform:
-            translate3d(12vw, 8vh, 0)
-            scale(1.08);
-
-    }
-
-    100% {
-
-        transform:
-            translate3d(5vw, 24vh, 0)
-            scale(1.02);
-
-    }
-
-}
-
-
-@keyframes ambientDriftBlue {
-
-    0% {
-
-        transform:
-            translate3d(0, 0, 0)
-            scale(1);
-
-    }
-
-    50% {
-
-        transform:
-            translate3d(-15vw, 11vh, 0)
-            scale(0.93);
-
-    }
-
-    100% {
-
-        transform:
-            translate3d(-7vw, -10vh, 0)
-            scale(1.08);
-
-    }
-
-}
-
-
-@keyframes ambientDriftTeal {
-
-    0% {
-
-        transform:
-            translate3d(0, 0, 0)
-            scale(1);
-
-    }
-
-    50% {
-
-        transform:
-            translate3d(16vw, -11vh, 0)
-            scale(1.09);
-
-    }
-
-    100% {
-
-        transform:
-            translate3d(-6vw, -18vh, 0)
-            scale(0.95);
-
-    }
-
-}
 
 
 /* =============================================================
@@ -1379,10 +1120,7 @@ p {
         0 0 0 0 rgba(255, 243, 164, 0.56);
 
     animation:
-        emergencyPulse
-        2.6s
-        ease-out
-        infinite;
+        none; /* Firefox perf: infinite decorative animation removed */
 
 }
 
@@ -1443,10 +1181,7 @@ p {
         1px solid rgba(255, 255, 255, 0.13);
 
     box-shadow:
-        0 12px 35px rgba(4, 27, 61, 0.18);
-
-    backdrop-filter:
-        blur(16px);
+        0px 10px 20px rgba(4, 27, 61, 0.18);
 
     transition:
         box-shadow var(--transition-medium),
@@ -1466,7 +1201,7 @@ p {
         );
 
     box-shadow:
-        0 15px 45px rgba(4, 27, 61, 0.28);
+        0px 10px 20px rgba(4, 27, 61, 0.28);
 
 }
 
@@ -1615,9 +1350,9 @@ p {
         rotate(-1deg);
 
     box-shadow:
-        0 12px 30px rgba(0, 0, 0, 0.22),
+        0px 10px 20px rgba(0, 0, 0, 0.22),
         0 0 0 0.24rem rgba(255, 183, 3, 0.16),
-        0 0 28px rgba(255, 183, 3, 0.16);
+        0px 0px 20px rgba(255, 183, 3, 0.16);
 
 }
 
@@ -1925,7 +1660,7 @@ p {
         brightness(1.03);
 
     box-shadow:
-        0 12px 30px rgba(255, 183, 3, 0.25);
+        0px 10px 20px rgba(255, 183, 3, 0.25);
 
 }
 
@@ -2251,12 +1986,7 @@ p {
     background-size:
         28px 28px;
 
-    mask-image:
-        linear-gradient(
-            100deg,
-            black,
-            transparent 72%
-        );
+    /* Firefox perf: mask-image removed. */
 
     opacity:
         0.58;
@@ -2402,10 +2132,7 @@ p {
         text;
 
     animation:
-        wordGradient
-        10s
-        ease-in-out
-        infinite;
+        none; /* Firefox perf: infinite decorative animation removed */
 
 }
 
@@ -2656,8 +2383,8 @@ p {
         translateY(-3px);
 
     box-shadow:
-        0 22px 52px rgba(15, 63, 140, 0.28),
-        0 0 28px rgba(76, 134, 207, 0.12);
+        0px 10px 20px rgba(15, 63, 140, 0.28),
+        0px 0px 20px rgba(76, 134, 207, 0.12);
 
 }
 
@@ -2786,9 +2513,6 @@ p {
 
     box-shadow:
         var(--shadow-sm);
-
-    backdrop-filter:
-        blur(12px);
 
     text-decoration:
         none;
@@ -2956,15 +2680,10 @@ p {
             transparent 72%
         );
 
-    filter:
-        blur(18px);
+    /* Firefox perf: blur filter removed */
 
     animation:
-        puzzleGlow
-        8s
-        ease-in-out
-        infinite
-        alternate;
+        none; /* Firefox perf: infinite decorative animation removed */
 
 }
 
@@ -3026,10 +2745,8 @@ p {
     box-shadow:
         var(--shadow-lg),
         0 0 0 0.45rem rgba(255, 255, 255, 0.35),
-        0 0 65px rgba(76, 134, 207, 0.15);
+        0px 0px 20px rgba(76, 134, 207, 0.15);
 
-    backdrop-filter:
-        blur(15px);
 
     transform:
         translate(-50%, -50%);
@@ -3038,10 +2755,7 @@ p {
         hidden;
 
     animation:
-        heroPhotoFloat
-        8s
-        ease-in-out
-        infinite;
+        none; /* Firefox perf: infinite decorative animation removed */
 
 }
 
@@ -3155,10 +2869,7 @@ p {
         0 0 0 0 rgba(34, 163, 90, 0.42);
 
     animation:
-        livePulse
-        2.4s
-        ease-out
-        infinite;
+        none; /* Firefox perf: infinite decorative animation removed */
 
 }
 
@@ -3235,9 +2946,6 @@ p {
 
     box-shadow:
         var(--shadow-md);
-
-    backdrop-filter:
-        blur(13px);
 
     font-family:
         var(--font-heading);
@@ -3335,7 +3043,7 @@ p {
 
     box-shadow:
         var(--shadow-lg),
-        0 0 28px rgba(255, 183, 3, 0.15);
+        0px 0px 20px rgba(255, 183, 3, 0.15);
 
 }
 
@@ -3352,10 +3060,7 @@ p {
         var(--blue-700);
 
     animation:
-        puzzleLearn
-        9s
-        ease-in-out
-        infinite;
+        none; /* Firefox perf: infinite decorative animation removed */
 
 }
 
@@ -3372,10 +3077,7 @@ p {
         var(--teal-700);
 
     animation:
-        puzzleExplore
-        10.5s
-        ease-in-out
-        infinite;
+        none; /* Firefox perf: infinite decorative animation removed */
 
 }
 
@@ -3392,10 +3094,7 @@ p {
         var(--coral-600);
 
     animation:
-        puzzleBelong
-        11s
-        ease-in-out
-        infinite;
+        none; /* Firefox perf: infinite decorative animation removed */
 
 }
 
@@ -3412,10 +3111,7 @@ p {
         var(--warning-600);
 
     animation:
-        puzzleGrow
-        9.8s
-        ease-in-out
-        infinite;
+        none; /* Firefox perf: infinite decorative animation removed */
 
 }
 
@@ -3675,9 +3371,6 @@ p {
 
     box-shadow:
         var(--shadow-lg);
-
-    backdrop-filter:
-        blur(16px);
 
     overflow:
         hidden;
@@ -4868,9 +4561,6 @@ p {
     background:
         rgba(255, 255, 255, 0.07);
 
-    backdrop-filter:
-        blur(10px);
-
 }
 
 
@@ -4983,10 +4673,7 @@ p {
         );
 
     animation:
-        announcementShine
-        7s
-        ease-in-out
-        infinite;
+        none; /* Firefox perf: infinite decorative animation removed */
 
 }
 
@@ -5301,10 +4988,9 @@ p {
         );
 
     box-shadow:
-        0 24px 70px rgba(0, 0, 0, 0.18);
+        0px 10px 20px rgba(0, 0, 0, 0.18);
 
-    backdrop-filter:
-        blur(10px);
+    
 
     overflow:
         hidden;
@@ -5328,7 +5014,7 @@ p {
 
     box-shadow:
         inset 0 0 0 1px rgba(255, 183, 3, 0.10),
-        inset 0 0 42px rgba(76, 134, 207, 0.06);
+        inset 0px 0px 20px rgba(76, 134, 207, 0.06);
 
     pointer-events:
         none;
@@ -5583,7 +5269,7 @@ p {
         rgba(255, 255, 255, 0.105);
 
     box-shadow:
-        0 18px 50px rgba(0, 0, 0, 0.15);
+        0px 10px 20px rgba(0, 0, 0, 0.15);
 
 }
 
@@ -6505,14 +6191,7 @@ p {
     overflow:
         hidden;
 
-    mask-image:
-        linear-gradient(
-            90deg,
-            transparent,
-            black 5%,
-            black 95%,
-            transparent
-        );
+    /* Firefox perf: mask-image removed (it re-masked the moving track every frame). */
 
 }
 
@@ -8127,7 +7806,7 @@ p {
         );
 
     box-shadow:
-        0 10px 28px rgba(191, 51, 64, 0.2);
+        0px 10px 20px rgba(191, 51, 64, 0.2);
 
     font-family:
         var(--font-heading);
@@ -8878,7 +8557,7 @@ p {
         translateY(-2px);
 
     box-shadow:
-        0 18px 42px rgba(255, 183, 3, 0.28);
+        0px 10px 20px rgba(255, 183, 3, 0.28);
 
 }
 
@@ -8906,8 +8585,7 @@ p {
     box-shadow:
         var(--shadow-lg);
 
-    backdrop-filter:
-        blur(14px);
+    
 
     animation:
         quickMenuEnter
@@ -9122,8 +8800,7 @@ p {
     background:
         rgba(4, 17, 39, 0.72);
 
-    backdrop-filter:
-        blur(10px);
+    
 
     animation:
         modalFade
@@ -9171,7 +8848,7 @@ p {
         var(--white);
 
     box-shadow:
-        0 34px 100px rgba(0, 0, 0, 0.32);
+        0px 10px 20px rgba(0, 0, 0, 0.32);
 
     animation:
         modalEnter
@@ -9491,8 +9168,7 @@ p {
     box-shadow:
         var(--shadow-lg);
 
-    backdrop-filter:
-        blur(12px);
+    
 
     pointer-events:
         auto;
@@ -9681,7 +9357,7 @@ p {
             rgba(255, 255, 255, 0.98);
 
         box-shadow:
-            -20px 0 60px rgba(4, 27, 61, 0.23);
+            -20px 0px 20px rgba(4, 27, 61, 0.23);
 
         transform:
             translateX(105%);
@@ -9720,8 +9396,7 @@ p {
         background:
             rgba(4, 17, 39, 0.58);
 
-        backdrop-filter:
-            blur(5px);
+        
 
         opacity:
             0;
@@ -11294,93 +10969,6 @@ p {
 }
 
 
-/* -------------------------------------------------------------
-   30.3 RICHER AMBIENT BACKGROUND
-------------------------------------------------------------- */
-
-body {
-    background:
-        radial-gradient(circle at 4% 8%, rgba(255, 183, 3, .20), transparent 27rem),
-        radial-gradient(circle at 96% 18%, rgba(76, 134, 207, .20), transparent 31rem),
-        radial-gradient(circle at 18% 72%, rgba(235, 112, 91, .10), transparent 28rem),
-        radial-gradient(circle at 80% 88%, rgba(13, 148, 136, .12), transparent 30rem),
-        linear-gradient(180deg, #fff9e9 0%, #edf6ff 34%, #e7f7f3 63%, #fff4dc 100%);
-}
-
-.ambient-orb--coral {
-    position: absolute;
-    top: 54%;
-    left: -18rem;
-    width: 40rem;
-    height: 40rem;
-    display: block;
-    border-radius: 50%;
-    filter: blur(90px);
-    opacity: .25;
-    background: radial-gradient(circle, rgba(235, 112, 91, .58), rgba(235, 112, 91, 0));
-    animation: ambientDriftCoral 50s ease-in-out infinite alternate;
-}
-
-.ambient-ribbon {
-    position: absolute;
-    display: block;
-    width: 58rem;
-    height: 12rem;
-    border: 1px solid rgba(255,255,255,.42);
-    border-radius: 50%;
-    opacity: .22;
-    pointer-events: none;
-}
-
-.ambient-ribbon--one {
-    top: 14%;
-    left: -12rem;
-    background: linear-gradient(90deg, transparent, rgba(255,183,3,.24), rgba(76,134,207,.18), transparent);
-    animation: ambientRibbonOne 42s ease-in-out infinite alternate;
-}
-
-.ambient-ribbon--two {
-    right: -18rem;
-    bottom: 16%;
-    background: linear-gradient(90deg, transparent, rgba(13,148,136,.18), rgba(255,183,3,.18), transparent);
-    animation: ambientRibbonTwo 48s ease-in-out infinite alternate;
-}
-
-.ambient-sparkles {
-    position: absolute;
-    inset: 0;
-    opacity: .30;
-    pointer-events: none;
-    background-image:
-        radial-gradient(circle at 15% 20%, rgba(255,183,3,.52) 0 2px, transparent 3px),
-        radial-gradient(circle at 82% 34%, rgba(76,134,207,.38) 0 2px, transparent 3px),
-        radial-gradient(circle at 28% 78%, rgba(13,148,136,.36) 0 2px, transparent 3px),
-        radial-gradient(circle at 72% 88%, rgba(235,112,91,.28) 0 2px, transparent 3px);
-    background-size: 32rem 30rem, 38rem 36rem, 34rem 35rem, 40rem 39rem;
-    animation: ambientSparkleShift 34s linear infinite;
-}
-
-@keyframes ambientDriftCoral {
-    0% { transform: translate3d(0,0,0) scale(.95); }
-    50% { transform: translate3d(18vw,-10vh,0) scale(1.08); }
-    100% { transform: translate3d(7vw,14vh,0) scale(1); }
-}
-
-@keyframes ambientRibbonOne {
-    0% { transform: translate3d(0,0,0) rotate(-18deg) scaleX(.96); }
-    100% { transform: translate3d(18vw,12vh,0) rotate(-10deg) scaleX(1.05); }
-}
-
-@keyframes ambientRibbonTwo {
-    0% { transform: translate3d(0,0,0) rotate(16deg) scaleX(1); }
-    100% { transform: translate3d(-20vw,-9vh,0) rotate(8deg) scaleX(1.08); }
-}
-
-@keyframes ambientSparkleShift {
-    from { transform: translate3d(0,0,0); }
-    to { transform: translate3d(2.2rem,-1.8rem,0); }
-}
-
 
 /* -------------------------------------------------------------
    30.4 WELCOMING HERO & SECTION BACKGROUNDS
@@ -11409,7 +10997,7 @@ body {
     width: 18rem;
     height: 18rem;
     border: 1.2rem solid rgba(255,183,3,.08);
-    box-shadow: 0 0 70px rgba(255,183,3,.08);
+    box-shadow: 0 0 20px rgba(255,183,3,.08);
 }
 
 .hero-section::after {
@@ -11418,7 +11006,7 @@ body {
     width: 22rem;
     height: 22rem;
     border: 1rem solid rgba(13,148,136,.07);
-    box-shadow: 0 0 80px rgba(13,148,136,.07);
+    box-shadow: 0 0 20px rgba(13,148,136,.07);
 }
 
 .about-section,
@@ -11505,7 +11093,7 @@ body {
     opacity: .28;
     background-image: radial-gradient(rgba(8,43,99,.085) 1.1px, transparent 1.1px);
     background-size: 28px 28px;
-    mask-image: linear-gradient(90deg, transparent, black 12%, black 88%, transparent);
+    /* Firefox perf: mask-image removed. */
 }
 
 .about-section::after,
@@ -11553,7 +11141,7 @@ body {
             radial-gradient(circle at 100% 0%, rgba(255,183,3,.14), transparent 18rem),
             radial-gradient(circle at 0% 100%, rgba(13,148,136,.10), transparent 18rem),
             rgba(255,255,255,.985);
-        box-shadow: -20px 0 60px rgba(4,27,61,.23);
+        box-shadow: -8px 0 20px rgba(4,27,61,.23);
         opacity: 1;
         visibility: visible;
         pointer-events: auto;
@@ -11573,7 +11161,7 @@ body {
         visibility: visible;
         pointer-events: auto;
         background: rgba(4,17,39,.62);
-        backdrop-filter: blur(5px);
+        
         transition: none;
     }
 
@@ -11616,7 +11204,7 @@ body {
     border-radius: 1.25rem;
     background: linear-gradient(135deg, rgba(255,255,255,.08), rgba(255,183,3,.055));
     box-shadow: 0 20px 60px rgba(0,0,0,.13);
-    backdrop-filter: blur(12px);
+    
 }
 
 .footer-social-strip__eyebrow {
@@ -11750,7 +11338,7 @@ body {
         border-radius: 1.05rem;
         background: rgba(4,27,61,.95);
         box-shadow: 0 18px 55px rgba(4,27,61,.30);
-        backdrop-filter: blur(16px);
+        
     }
 
     .mobile-quick-dock__item {
@@ -11947,9 +11535,9 @@ body {
         );
 
     box-shadow:
-        0 10px 28px rgba(0, 0, 0, 0.18),
+        0px 10px 20px rgba(0, 0, 0, 0.18),
         0 0 0 0.22rem rgba(237, 180, 41, 0.12),
-        0 0 34px rgba(77, 148, 166, 0.14);
+        0px 0px 20px rgba(77, 148, 166, 0.14);
 
 }
 
@@ -12110,10 +11698,9 @@ body.page-routing-enabled main > section[hidden] {
         );
 
     box-shadow:
-        0 18px 45px rgba(4, 23, 53, 0.18);
+        0px 10px 20px rgba(4, 23, 53, 0.18);
 
-    backdrop-filter:
-        blur(14px);
+    
 
 }
 
@@ -12219,7 +11806,7 @@ body.page-routing-enabled main > section[hidden] {
         );
 
     box-shadow:
-        0 18px 48px rgba(4, 23, 53, 0.08);
+        0px 10px 20px rgba(4, 23, 53, 0.08);
 
 }
 
@@ -12252,7 +11839,7 @@ body.page-routing-enabled main > section[hidden] {
         );
 
     box-shadow:
-        0 12px 32px rgba(77, 148, 166, 0.22);
+        0px 10px 20px rgba(77, 148, 166, 0.22);
 
 }
 
@@ -12425,7 +12012,7 @@ body.page-routing-enabled main > section[hidden] {
         rgba(255, 255, 255, 0.92);
 
     box-shadow:
-        0 20px 60px rgba(4, 23, 53, 0.10);
+        0px 10px 20px rgba(4, 23, 53, 0.10);
 
 }
 
@@ -12547,7 +12134,7 @@ body.page-routing-enabled main > section[hidden] {
         );
 
     box-shadow:
-        0 15px 35px rgba(237, 180, 41, 0.20);
+        0px 10px 20px rgba(237, 180, 41, 0.20);
 
 }
 
@@ -12942,27 +12529,11 @@ body.page-routing-enabled main > section[hidden] {
     --content-width-wide: 1320px;
     --section-space: clamp(3.7rem, 7vw, 6.2rem);
 
-    --shadow-sm: 0 7px 20px rgba(0, 42, 99, 0.07);
-    --shadow-md: 0 14px 38px rgba(0, 42, 99, 0.10);
-    --shadow-lg: 0 22px 60px rgba(0, 42, 99, 0.14);
+    --shadow-sm: 0 3px 10px rgba(0, 42, 99, 0.08);
+    --shadow-md: 0 6px 16px rgba(0, 42, 99, 0.10);
+    --shadow-lg: 0 10px 24px rgba(0, 42, 99, 0.14);
 }
 
-body {
-    background:
-        radial-gradient(circle at 5% 5%, rgba(237, 180, 41, 0.18), transparent 24rem),
-        radial-gradient(circle at 95% 15%, rgba(77, 148, 166, 0.18), transparent 27rem),
-        radial-gradient(circle at 50% 100%, rgba(76, 135, 43, 0.12), transparent 30rem),
-        linear-gradient(180deg, #fffaf0 0%, #f1f7fb 43%, #f2f8ed 100%);
-}
-
-.ambient-orb {
-    opacity: 0.16;
-}
-
-.ambient-ribbon,
-.ambient-sparkles {
-    opacity: 0.22;
-}
 
 .main-header {
     background:
@@ -14141,13 +13712,8 @@ body {
 .faq-section::before,
 .contact-section::before {
     opacity: 0.11 !important;
-    mask-image: linear-gradient(
-        180deg,
-        transparent,
-        black 18%,
-        black 82%,
-        transparent
-    ) !important;
+    /* Firefox perf: full-height section masks removed. */
+    mask-image: none !important;
 }
 
 /* Soft fades keep the intentionally dark Updates hub polished. */
@@ -14370,7 +13936,7 @@ body {
             );
 
         box-shadow:
-            0 10px 28px rgba(4, 27, 61, 0.08);
+            0px 10px 20px rgba(4, 27, 61, 0.08);
     }
 
 
@@ -24283,8 +23849,7 @@ L14596: closes the current CSS declaration block.
     border-radius:
         1.15rem;
 
-    filter:
-        drop-shadow(0 14px 26px rgba(0, 74, 173, 0.12));
+    /* Firefox perf: filter removed */
 
 }
 
@@ -24420,18 +23985,17 @@ L14596: closes the current CSS declaration block.
         );
 
     box-shadow:
-        0 20px 46px rgba(0, 74, 173, 0.10),
+        0px 10px 20px rgba(0, 74, 173, 0.10),
         0 8px 18px rgba(77, 148, 166, 0.08),
         inset 0 1px 0 rgba(255, 255, 255, 0.85);
 
-    backdrop-filter:
-        blur(8px);
+    
 
     overflow:
         hidden;
 
     animation:
-        heroLogoFloat 7s ease-in-out infinite;
+        none; /* Firefox perf: infinite decorative animation removed */
 
 }
 
@@ -24516,7 +24080,7 @@ L14596: closes the current CSS declaration block.
         1;
 
     animation:
-        heroLogoSheen 11s ease-in-out infinite;
+        none; /* Firefox perf: infinite decorative animation removed */
 
 }
 
@@ -24547,8 +24111,7 @@ L14596: closes the current CSS declaration block.
     object-position:
         center center;
 
-    filter:
-        drop-shadow(0 8px 18px rgba(0, 74, 173, 0.08));
+    /* Firefox perf: filter removed */
 
 }
 
@@ -24728,12 +24291,11 @@ L14596: closes the current CSS declaration block.
         );
 
     box-shadow:
-        0 18px 42px rgba(0, 74, 173, 0.08),
+        0px 10px 20px rgba(0, 74, 173, 0.08),
         0 8px 18px rgba(77, 148, 166, 0.06),
         inset 0 1px 0 rgba(255, 255, 255, 0.85);
 
-    backdrop-filter:
-        blur(10px);
+    
 
     overflow:
         hidden;
@@ -24744,7 +24306,7 @@ L14596: closes the current CSS declaration block.
         border-color 0.35s ease;
 
     animation:
-        heroLogoDrift 8s ease-in-out infinite;
+        none; /* Firefox perf: infinite decorative animation removed */
 
 }
 
@@ -24857,8 +24419,7 @@ L14596: closes the current CSS declaration block.
     object-position:
         center center;
 
-    filter:
-        drop-shadow(0 7px 16px rgba(0, 74, 173, 0.05));
+    /* Firefox perf: filter removed */
 
 }
 
@@ -24890,7 +24451,7 @@ L14596: closes the current CSS declaration block.
         translateY(-2px);
 
     box-shadow:
-        0 22px 46px rgba(0, 74, 173, 0.095),
+        0px 10px 20px rgba(0, 74, 173, 0.095),
         0 9px 22px rgba(77, 148, 166, 0.07),
         inset 0 1px 0 rgba(255, 255, 255, 0.88);
 
@@ -24991,8 +24552,7 @@ L14596: closes the current CSS declaration block.
     box-shadow:
         none;
 
-    backdrop-filter:
-        none;
+    
 
     padding:
         0.25rem;
@@ -25007,7 +24567,7 @@ L14596: closes the current CSS declaration block.
        Keep the motion restrained: only a few pixels over a long cycle.
     */
     animation:
-        heroLogoSeamlessFloat 8.5s ease-in-out infinite;
+        none; /* Firefox perf: infinite decorative animation removed */
 
     transition:
         transform 0.35s ease;
@@ -25048,8 +24608,7 @@ L14596: closes the current CSS declaration block.
             transparent 76%
         );
 
-    filter:
-        blur(22px);
+    /* Firefox perf: blur filter removed */
 
     opacity:
         0.9;
@@ -25083,14 +24642,9 @@ L14596: closes the current CSS declaration block.
     z-index:
         1;
 
-    mix-blend-mode:
-        multiply;
-
+    /* Firefox perf: mix-blend-mode and filter removed; the logo PNG now has a transparent background. */
     background:
         transparent;
-
-    filter:
-        drop-shadow(0 10px 18px rgba(0, 74, 173, 0.055));
 
     transform:
         translateZ(0);
@@ -25239,12 +24793,11 @@ L14596: closes the current CSS declaration block.
         1px solid rgba(77, 148, 166, 0.12);
 
     box-shadow:
-        0 18px 44px rgba(0, 74, 173, 0.065),
+        0px 10px 20px rgba(0, 74, 173, 0.065),
         0 7px 18px rgba(77, 148, 166, 0.05),
         inset 0 1px 0 rgba(255, 255, 255, 0.66);
 
-    backdrop-filter:
-        blur(7px);
+    
 
     overflow:
         hidden;
@@ -25253,7 +24806,7 @@ L14596: closes the current CSS declaration block.
        Slow and small: enough to feel alive, not enough to distract.
     */
     animation:
-        headsUpHeroLogoFloat 10s ease-in-out infinite;
+        none; /* Firefox perf: infinite decorative animation removed */
 
     transition:
         transform 280ms ease,
@@ -25304,14 +24857,13 @@ L14596: closes the current CSS declaration block.
             transparent 36%
         );
 
-    filter:
-        blur(26px);
+    /* Firefox perf: blur filter removed */
 
     opacity:
         0.75;
 
     animation:
-        headsUpHeroLogoAura 14s ease-in-out infinite alternate;
+        none; /* Firefox perf: infinite decorative animation removed */
 
 }
 
@@ -25383,37 +24935,11 @@ L14596: closes the current CSS declaration block.
     background:
         transparent;
 
-    mix-blend-mode:
-        multiply;
-
-    filter:
-        saturate(1.015)
-        contrast(1.01)
-        drop-shadow(0 9px 17px rgba(0, 74, 173, 0.045));
-
     /*
-       Feather the source image's outer canvas instead of showing a hard
-       white rectangle. Both prefixed and standard properties are provided.
+       Firefox perf: mix-blend-mode, filter, and mask-image removed.
+       The logo PNG now has a transparent background, so no blending or
+       edge feathering is needed to hide a white rectangle.
     */
-    -webkit-mask-image:
-        radial-gradient(
-            ellipse at center,
-            #000 0%,
-            #000 77%,
-            rgba(0, 0, 0, 0.98) 84%,
-            rgba(0, 0, 0, 0.78) 93%,
-            transparent 100%
-        );
-
-    mask-image:
-        radial-gradient(
-            ellipse at center,
-            #000 0%,
-            #000 77%,
-            rgba(0, 0, 0, 0.98) 84%,
-            rgba(0, 0, 0, 0.78) 93%,
-            transparent 100%
-        );
 
 }
 
@@ -25480,7 +25006,7 @@ L14596: closes the current CSS declaration block.
         rgba(77, 148, 166, 0.18);
 
     box-shadow:
-        0 21px 48px rgba(0, 74, 173, 0.075),
+        0px 10px 20px rgba(0, 74, 173, 0.075),
         0 8px 20px rgba(77, 148, 166, 0.055),
         inset 0 1px 0 rgba(255, 255, 255, 0.70);
 
@@ -25741,7 +25267,7 @@ L14596: closes the current CSS declaration block.
     box-shadow:
         inset 0 0 0 0.3rem rgba(255, 255, 255, 0.11),
         0 0 1.75rem var(--bubble-glow, rgba(77, 148, 166, 0.08));
-    filter: saturate(1.12) contrast(1.03);
+    /* Firefox perf: filter removed */
     opacity: 0;
     will-change: opacity, transform;
     animation: headsUpSiteBubbleLife var(--bubble-duration, 7s) cubic-bezier(0.32, 0, 0.2, 1) forwards;
